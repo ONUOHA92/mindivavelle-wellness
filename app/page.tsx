@@ -24,7 +24,7 @@ export default function Home() {
       <section className="hero">
         <div className="wrap hero-grid">
           <div>
-            <h1>Where Clarity Meets Compassion</h1>
+            <h1>A clearer mind, a healthier tomorrow.</h1>
             <p className="lead">
               Your mental health deserves thoughtful, individualized attention.
               At Mindavelle Psychiatry & Wellness, we offer psychiatric

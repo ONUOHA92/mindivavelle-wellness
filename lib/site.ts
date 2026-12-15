@@ -5,7 +5,7 @@ export const SITE = {
   phoneHref: 'tel:+9832233907',
   email: 'mindavelle.qe@gmail.com',
   hours: '9:00 AM to 8:00 PM ET',
-  tagline: 'Where Clarity Meets Compassion.',
+  tagline: 'A clearer mind, a healthier tomorrow.',
   bookingWidget:
     'https://link.ibossentertainment.com/widget/booking/LdAisew8KnSaZ34zRUQz',
   formWidget:
@@ -23,7 +23,7 @@ export const NAV = [
 const CDN = 'https://vibe.filesafe.space/1796402896310569133';
 export const IMG = {
   og: `/images/logo.jpg`,
-  hero: `${CDN}/assets/fcb56cfb-e6bd-416c-ab92-203dc3aba15e.jpeg`,
+  hero: `/images/hero.jpeg`,
   provider: `/images/provider.jpeg`,
   services: `/images/queen.jpeg`,
   about: `${CDN}/assets/2ffb42fb-cc5e-4161-a757-f565d4ba163d.jpeg`,
@@ -44,7 +44,6 @@ export const INSURANCE = [
   'Carelon Behavioral Health',
   'Anthem Blue Cross and Blue Shield Colorad',
   'Curative',
-  
 ];
 
 // 'Harvard Pilgrim',

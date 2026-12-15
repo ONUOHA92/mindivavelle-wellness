@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   authors: [{ name: SITE.name }],
   openGraph: {
     type: 'website',
-    title: 'Where Clarity Meets Compassion| Mindavelle Psychiatry & Wellness',
+    title: 'A clearer mind, a healthier tomorrow. | Mindavelle Psychiatry & Wellness',
     description:
       'Feel heard from the first conversation. Explore in-person and telehealth mental health care in Massachusetts and book a free consultation in English, Haitian Creole, or French.',
     images: [IMG.og],
