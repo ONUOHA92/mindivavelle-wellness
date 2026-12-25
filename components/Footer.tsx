@@ -2,16 +2,37 @@ import Link from 'next/link';
 import { NAV, SITE } from '@/lib/site';
 
 export default function Footer() {
+  const organizationSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'MedicalBusiness',
+    name: SITE.name,
+    url: SITE.url,
+    description: SITE.tagline,
+    telephone: SITE.phone,
+    email: SITE.email,
+    areaServed: {
+      '@type': 'State',
+      name: 'Colorado',
+    },
+    availableLanguage: ['English'],
+  };
+
   return (
     <>
-      <footer className="site-footer">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+      />
+      <footer className="site-footer" aria-label="Site footer">
         <div className="wrap footer-grid">
-          <div>
-            <p className="footer-brand">{SITE.name}</p>
+          <section aria-label="About Mindavelle Psychiatry and Wellness">
+            <Link href="/" className="footer-brand">
+              {SITE.name}
+            </Link>
             <p>{SITE.tagline}</p>
-          </div>
-          <div>
-            <h3>Pages</h3>
+          </section>
+          <nav aria-label="Footer navigation">
+            <h2>Pages</h2>
             <ul>
               {NAV.map((n) => (
                 <li key={n.href}>
@@ -19,28 +40,36 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
-          </div>
-          <div>
-            <h3>Practice</h3>
-            <p>Colorado | Telehealth Services</p>
-            <p>English </p>
+          </nav>
+          <section aria-label="Practice information">
+            <h2>Practice</h2>
+            <p>Colorado telehealth psychiatric services</p>
+            <p>Care available in English</p>
+            <p>
+              <a href={SITE.phoneHref}>Call {SITE.phone}</a>
+              {' · '}
+              <a href={`mailto:${SITE.email}`}>Email us</a>
+            </p>
             <p className="crisis">
               If you are in crisis or need immediate help, call or text{' '}
-              <strong>988</strong> or call <strong>911</strong>.
+              <strong><a href="tel:988">988</a></strong> or call{' '}
+              <strong><a href="tel:911">911</a></strong>.
             </p>
-          </div>
+          </section>
         </div>
-        <div className="wrap footer-base">© 2026 {SITE.name}.</div>
+        <div className="wrap footer-base">
+          © {new Date().getFullYear()} {SITE.name}. All rights reserved.
+        </div>
       </footer>
 
-      <div className="mobile-bar">
-        <a href={SITE.phoneHref} className="btn btn-ghost">
+      <nav className="mobile-bar" aria-label="Quick contact">
+        <a href={SITE.phoneHref} className="btn btn-ghost" aria-label={`Call ${SITE.name}`}>
           Call
         </a>
         <Link href="/contact" className="btn btn-primary">
-           Consultation
+          Free Consultation
         </Link>
-      </div>
+      </nav>
     </>
   );
 }

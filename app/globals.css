@@ -153,9 +153,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .site-footer { background: var(--emerald); color: var(--cream); padding: 3.5rem 0 1.5rem; font-size: 0.97rem; }
 .site-footer a { color: #fff; text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
-.site-footer h3 { font-family: var(--sans); font-size: 0.95rem; font-weight: 600; color: #fff; margin-bottom: 0.8rem; }
+.site-footer h2 { font-family: var(--sans); font-size: 0.95rem; font-weight: 600; color: #fff; margin-bottom: 0.8rem; }
 .footer-grid { display: grid; grid-template-columns: 1.2fr 0.8fr 1.4fr; gap: 2.5rem; }
-.footer-brand { font-family: var(--serif); font-size: 1.5rem; color: #fff; margin-bottom: 0.4rem; }
+.footer-brand { display: inline-block; font-family: var(--serif); font-size: 1.5rem; color: #fff; margin-bottom: 0.4rem; font-weight: 600; }
 .footer-grid li + li { margin-top: 0.4rem; }
 .crisis { margin-top: 1rem; color: #fff; }
 .footer-base { border-top: 1px solid rgba(255,255,255,0.15); margin-top: 2.5rem; padding-top: 1.2rem; font-size: 0.88rem; }

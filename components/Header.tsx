@@ -23,8 +23,8 @@ export default function Header() {
             <Image
               src="/images/logo.jpeg"
               alt="We Listen Mental Wellness"
-              width={78}
-              height={60}
+              width={120}
+              height={80}
               priority
             />
             <small>Mental Wellness</small>
