@@ -1,8 +1,15 @@
 import type { Metadata } from 'next';
+import { Lora, Source_Sans_3 } from 'next/font/google';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { IMG, SITE } from '@/lib/site';
 import './globals.css';
+
+const lora = Lora({ subsets: ['latin'], variable: '--font-heading' });
+const sourceSans = Source_Sans_3({
+  subsets: ['latin'],
+  variable: '--font-body',
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -26,7 +33,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${lora.variable} ${sourceSans.variable}`}
+      suppressHydrationWarning
+    >
       <body suppressHydrationWarning>
         <a href="#main" className="skip">
           Skip to content
