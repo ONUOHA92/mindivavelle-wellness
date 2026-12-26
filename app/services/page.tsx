@@ -1,35 +1,31 @@
-import type { Metadata } from 'next';
 import CtaBand from '@/components/CtaBand';
 import Photo from '@/components/Photo';
+import Reveal from '@/components/Reveal';
 import { AGES, CONDITIONS, IMG } from '@/lib/site';
+import { createPageMetadata } from '@/lib/metadata';
 
-export const metadata: Metadata = {
-  title: 'Psychiatric Evaluations, Medication Management & Therapy | We Listen',
+export const metadata = createPageMetadata({
+  title: 'Psychiatric Services in Colorado',
   description:
-    'Comprehensive psychiatric evaluations, medication management, and individual psychotherapy (talk therapy) in person in Brockton, MA, and by telehealth across Massachusetts.',
-  openGraph: {
-    title:
-      'Psychiatric Evaluations, Medication Management & Therapy | We Listen',
-    description:
-      'Comprehensive psychiatric evaluations, medication management, and individual psychotherapy (talk therapy) in person in Brockton, MA, and by telehealth across Massachusetts.',
-  },
-};
+    'Explore psychiatric evaluations, medication management, and supportive therapy by telehealth across Colorado for concerns including anxiety, depression, ADHD, and PTSD.',
+  path: '/services',
+});
 
 export default function Services() {
   return (
     <>
       <section className="page-head">
-        <div className="wrap">
-          <h1>Services</h1>
+        <Reveal className="wrap">
+          <h1>Psychiatric Services in Colorado</h1>
           <p className="lead">
             We begin with a personalized evaluation to understand your needs and
             determine the right care for you.
           </p>
-        </div>
+        </Reveal>
       </section>
 
       <section className="section">
-        <div className="wrap split flip">
+        <Reveal className="wrap split flip">
           <div className="stack">
             <p className="lead">
               You deserve care that begins with listening and a space where you
@@ -77,11 +73,11 @@ export default function Services() {
             alt="A woman at home in a private, softly lit room talking with a clinician through a laptop during a telehealth visit"
             ratio="5/ 5"
           />
-        </div>
+        </Reveal>
       </section>
 
       <section className="section tint">
-        <div className="wrap">
+        <Reveal className="wrap">
           <p className="kicker">Comprehensive Care</p>
           <h2>Conditions We Treat</h2>
           <p className="lead">
@@ -94,11 +90,11 @@ export default function Services() {
               <li key={c}>{c}</li>
             ))}
           </ul>
-        </div>
+        </Reveal>
       </section>
 
       <section className="section">
-        <div className="wrap split" style={{ alignItems: 'start' }}>
+        <Reveal className="wrap split" style={{ alignItems: 'start' }}>
           <div>
             <h2>Languages</h2>
             <p>
@@ -113,7 +109,7 @@ export default function Services() {
               ))}
             </ul>
           </div>
-        </div>
+        </Reveal>
       </section>
 
       <CtaBand />

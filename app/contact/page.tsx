@@ -1,25 +1,22 @@
 import Link from 'next/link';
-import type { Metadata } from 'next';
 import Photo from '@/components/Photo';
+import Reveal from '@/components/Reveal';
 import { IMG, SITE } from '@/lib/site';
+import { createPageMetadata } from '@/lib/metadata';
 
-export const metadata: Metadata = {
-  title: 'Book a Free 15-Minute Consultation | We Listen Mental Wellness',
+export const metadata = createPageMetadata({
+  title: 'Contact the Practice',
   description:
-    'Book a free 15-minute consultation with We Listen Mental Wellness. No payment required to book — in-person and telehealth care in Massachusetts.',
-  openGraph: {
-    title: 'Book a Free 15-Minute Consultation | We Listen Mental Wellness',
-    description:
-      'Book a free 15-minute consultation with We Listen Mental Wellness. No payment required to book — in-person and telehealth care in Massachusetts.',
-  },
-};
+    'Request a telehealth appointment with Mindavelle Psychiatry & Wellness. Contact the practice by phone, email, or message. Serving patients across Colorado.',
+  path: '/contact',
+});
 
 export default function Contact() {
   return (
     <>
       <section className="page-head">
-        <div className="wrap">
-          <h1>Book an Appointment with Mindavelle Psychiatry $ Wellness</h1>
+        <Reveal className="wrap">
+          <h1>Book a Telehealth Appointment in Colorado</h1>
           <p className="lead">
             Connect with care without traveling to the office. Mindavelle offers
             telehealth psychiatric appointments for patients in Colorado
@@ -28,11 +25,11 @@ export default function Contact() {
             Now accepting new patients. Patient and provider referrals are
             welcome.
           </span>
-        </div>
+        </Reveal>
       </section>
 
       <section className="section" style={{ paddingTop: '1.5rem' }}>
-        <div className="wrap contact-grid">
+        <Reveal className="wrap contact-grid">
           <Link
             href="https://app.allia.health/book/queen-eze-oqbju"
             className="btn btn-primary header-cta"
@@ -73,11 +70,11 @@ export default function Contact() {
               </p>
             </div>
           </aside>
-        </div>
+        </Reveal>
       </section>
 
       <section className="section tint" id="send-a-message">
-        <div className="wrap measure">
+        <Reveal className="wrap measure">
           <h2>Send Us a Message</h2>
           <p>
             Have a question before you book? Send us a message and we'll get
@@ -92,7 +89,7 @@ export default function Contact() {
               loading="lazy"
             />
           </div>
-        </div>
+        </Reveal>
       </section>
     </>
   );

@@ -1,42 +1,36 @@
-import type { Metadata } from 'next';
 import CtaBand from '@/components/CtaBand';
 import Photo from '@/components/Photo';
+import Reveal from '@/components/Reveal';
 import { IMG } from '@/lib/site';
+import { createPageMetadata } from '@/lib/metadata';
 
-export const metadata: Metadata = {
-  title: 'About We Listen Mental Wellness | Culturally Sensitive Care',
+export const metadata = createPageMetadata({
+  title: 'About the Practice',
   description:
-    'Learn how we provide compassionate, multilingual care in person in Brockton, MA, and by telehealth across Massachusetts.',
-  openGraph: {
-    title: 'About We Listen Mental Wellness | Culturally Sensitive Care',
-    description:
-      'Learn how we provide compassionate, multilingual care in person in Brockton, MA, and by telehealth across Massachusetts.',
-  },
-};
+    'Meet Queen Eze, a board-certified psychiatric mental health nurse practitioner providing compassionate, individualized telehealth care across Colorado.',
+  path: '/about',
+});
 
 export default function About() {
   return (
     <>
       <section className="page-head">
-        <div className="wrap">
+        <Reveal className="wrap">
           <h1>Care that recognizes the person behind the symptoms</h1>
           <p className="lead">
-            We Listen Mental Wellness provides compassionate, culturally
-            sensitive mental health care in person in Brockton, MA, and by
-            telehealth across Massachusetts — in English, Haitian Creole, and
-            French. We believe good care starts with feeling truly heard, in the
-            language you're most comfortable speaking.
+            Mindavelle Psychiatry & Wellness provides compassionate,
+            individualized psychiatric care by telehealth across Colorado.
+            Care is available in English, and we believe good care starts with
+            feeling truly heard and understood.
           </p>
-        </div>
+        </Reveal>
       </section>
 
       <section className="section">
-        <div className="wrap split" style={{ alignItems: 'start' }}>
+        <Reveal className="wrap split" style={{ alignItems: 'start' }}>
           <Photo
             src={IMG.provider}
-            alt="Queen Eze, MSN, APRN, PMHNP-BC
-
-, Board-Certified Psychiatric Mental Health Nurse Practitioner"
+            alt="Queen Eze, MSN, APRN, PMHNP-BC, board-certified psychiatric mental health nurse practitioner"
             ratio="4 / 5"
             position="top"
             sizes="(max-width: 900px) 80vw, 35vw"
@@ -81,17 +75,17 @@ export default function About() {
                 changes that matter to you.
               </p>
               <p>
-                At We Listen Mental Wellness, we're here to support your
+                At Mindavelle Psychiatry & Wellness, we're here to support your
                 emotional well-being and personal growth. You deserve to be
                 heard, understood, and supported.
               </p>
             </div>
           </div>
-        </div>
+        </Reveal>
       </section>
 
       <section className="section tint">
-        <div className="wrap split flip">
+        <Reveal className="wrap split flip">
           <div>
             <blockquote className="pull" style={{ fontSize: '1.7rem' }}>
               “Healing begins with being heard.”
@@ -114,7 +108,7 @@ export default function About() {
             alt="A woman seated by a bright window, listening thoughtfully during an unhurried conversation"
             ratio="4 / 5"
           />
-        </div>
+        </Reveal>
       </section>
 
       <CtaBand />

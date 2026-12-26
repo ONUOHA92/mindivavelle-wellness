@@ -1,29 +1,27 @@
-import type { Metadata } from "next";
 import Link from "next/link";
+import Reveal from "@/components/Reveal";
 import { INSURANCE } from "@/lib/site";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
-  title: "Fees & Accepted Insurance | We Listen Mental Wellness",
+export const metadata = createPageMetadata({
+  title: "Fees & Accepted Insurance",
   description:
-    "Initial session $250, standard visit $150. See accepted insurance plans, including Aetna, Harvard Pilgrim, Medicaid, and TRICARE.",
-  openGraph: {
-    title: "Fees & Accepted Insurance | We Listen Mental Wellness",
-    description: "Initial session $250, standard visit $150. See accepted insurance plans.",
-  },
-};
+    "See Mindavelle Psychiatry & Wellness self-pay rates: $250 for an initial session and $150 for standard visits. Review listed insurance plans and confirm coverage.",
+  path: "/fees-insurance",
+});
 
 export default function Fees() {
   return (
     <>
       <section className="page-head">
-        <div className="wrap">
+        <Reveal className="wrap">
           <h1>Fees &amp; Insurance</h1>
           <p className="lead">Clear pricing, and we accept a wide range of insurance plans.</p>
-        </div>
+        </Reveal>
       </section>
 
       <section className="section">
-        <div className="wrap">
+        <Reveal className="wrap">
           <div className="price-grid">
             <div className="price">
               <h2>Initial Session</h2>
@@ -44,16 +42,16 @@ export default function Fees() {
             ))}
           </ul>
           <p className="note">Coverage and eligibility vary by plan. Contact us to confirm your benefits.</p>
-        </div>
+        </Reveal>
       </section>
 
       <section className="cta-band">
-        <div className="wrap">
+        <Reveal className="wrap">
           <h2>Questions about coverage?</h2>
           <Link href="/contact" className="btn btn-light">
             Ask About Insurance
           </Link>
-        </div>
+        </Reveal>
       </section>
     </>
   );

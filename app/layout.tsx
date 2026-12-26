@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Lora, Source_Sans_3 } from 'next/font/google';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import MotionProvider from '@/components/MotionProvider';
 import { IMG, SITE } from '@/lib/site';
 import './globals.css';
 
@@ -13,18 +14,30 @@ const sourceSans = Source_Sans_3({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: 'Colorado Telehealth Psychiatry | Mindavelle Psychiatry & Wellness',
+  title: {
+    default: 'Colorado Telepsychiatry | Mindavelle Psychiatry & Wellness',
+    template: '%s | Mindavelle Psychiatry & Wellness',
+  },
   description:
-    'At Mindavelle Psychiatry & Wellness, we offer personalized psychiatric evaluation and care for a range of mental health concerns.',
+    'Compassionate psychiatric evaluations, medication management, and supportive therapy by telehealth across Colorado. Care for children, teens, and adults.',
   authors: [{ name: SITE.name }],
+  alternates: { canonical: '/' },
   openGraph: {
     type: 'website',
-    title: 'A clearer mind, a healthier tomorrow. | Mindavelle Psychiatry & Wellness',
+    siteName: SITE.name,
+    url: '/',
+    title: 'Colorado Telepsychiatry | Mindavelle Psychiatry & Wellness',
     description:
-      'Feel heard from the first conversation. Explore in-person and telehealth mental health care in Massachusetts and book a free consultation in English, Haitian Creole, or French.',
+      'Compassionate psychiatric evaluations, medication management, and supportive therapy by telehealth across Colorado.',
+    images: [{ url: IMG.og, alt: `${SITE.name} logo` }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Colorado Telepsychiatry | Mindavelle Psychiatry & Wellness',
+    description:
+      'Compassionate psychiatric evaluations, medication management, and supportive therapy by telehealth across Colorado.',
     images: [IMG.og],
   },
-  twitter: { card: 'summary_large_image', images: [IMG.og] },
 };
 
 export default function RootLayout({
@@ -39,12 +52,14 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body suppressHydrationWarning>
-        <a href="#main" className="skip">
-          Skip to content
-        </a>
-        <Header />
-        <main id="main">{children}</main>
-        <Footer />
+        <MotionProvider>
+          <a href="#main" className="skip">
+            Skip to content
+          </a>
+          <Header />
+          <main id="main">{children}</main>
+          <Footer />
+        </MotionProvider>
       </body>
     </html>
   );

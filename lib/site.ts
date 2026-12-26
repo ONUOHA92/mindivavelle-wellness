@@ -42,7 +42,7 @@ export const INSURANCE = [
   'Aetna',
   'Cigna',
   'Carelon Behavioral Health',
-  'Anthem Blue Cross and Blue Shield Colorad',
+  'Anthem Blue Cross and Blue Shield of Colorado',
   'Curative',
 ];
 

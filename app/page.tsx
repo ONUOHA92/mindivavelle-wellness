@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import CtaBand from '@/components/CtaBand';
 import Photo from '@/components/Photo';
+import Reveal from '@/components/Reveal';
 import { AGES, IMG, SITE } from '@/lib/site';
 
 const SERVICES = [
@@ -23,50 +24,54 @@ export default function Home() {
     <>
       <section className="hero">
         <div className="wrap hero-grid">
-          <div>
-            <h1>A clearer mind, a healthier tomorrow.</h1>
-            <p className="lead">
-              Your mental health deserves thoughtful, individualized attention.
-              At Mindavelle Psychiatry & Wellness, we offer psychiatric
-              evaluations, medication management when appropriate, and
-              supportive therapy through telehealth across Colorado.
-            </p>
-            <div className="btn-row">
-              <Link href="/contact" className="btn btn-primary">
-                Request an Appointment
-              </Link>
-              <a href={SITE.phoneHref} className="btn btn-ghost">
-                Call Us
-              </a>
+          <Reveal direction="left">
+            <div>
+              <p className="hero-kicker">Compassionate telepsychiatry in Colorado</p>
+              <h1>A clearer mind, a healthier tomorrow.</h1>
+              <p className="lead">
+                Your mental health deserves thoughtful, individualized
+                attention. At Mindavelle Psychiatry & Wellness, we offer
+                psychiatric evaluations, medication management when
+                appropriate, and supportive therapy through telehealth across
+                Colorado.
+              </p>
+              <div className="btn-row">
+                <Link href="/contact" className="btn btn-primary">
+                  Request an Appointment
+                </Link>
+                <a href={SITE.phoneHref} className="btn btn-ghost">
+                  Call Us
+                </a>
+              </div>
             </div>
-          </div>
-          <Photo
-            src={IMG.hero}
-            alt="A woman relaxing in a quiet, sunlit living room while working on a laptop near a window"
-            ratio="4 / 5"
-            priority
-            className="arch"
-          />
+          </Reveal>
+          <Reveal direction="right">
+            <Photo
+              src={IMG.hero}
+              alt="A woman relaxing in a quiet, sunlit living room while working on a laptop near a window"
+              ratio="4 / 5"
+              priority
+              className="arch"
+            />
+          </Reveal>
         </div>
       </section>
 
       <section className="trust" aria-label="Practice highlights">
-        <div className="wrap">
+        <Reveal className="wrap">
           <ul>
             <li>Telepsychiatry across Colorado</li>
             <li>English </li>
             <li>Insurance accepted</li>
           </ul>
-        </div>
+        </Reveal>
       </section>
 
       <section className="section">
-        <div className="wrap split">
+        <Reveal className="wrap split">
           <Photo
             src={IMG.provider}
-            alt="Queen Eze, MSN, APRN, PMHNP-BC
-
-, Board-Certified Psychiatric Mental Health Nurse Practitioner at We Listen Mental Wellness"
+            alt="Queen Eze, MSN, APRN, PMHNP-BC, board-certified psychiatric mental health nurse practitioner at Mindavelle Psychiatry & Wellness"
             ratio="4 / 5"
             position="top"
             sizes="(max-width: 900px) 80vw, 35vw"
@@ -93,11 +98,11 @@ export default function Home() {
               </Link>
             </div>
           </div>
-        </div>
+        </Reveal>
       </section>
 
       <section className="section tint">
-        <div className="wrap">
+        <Reveal className="wrap">
           <h2>Our services</h2>
           <div className="svc-list">
             {SERVICES.map((s) => (
@@ -108,11 +113,11 @@ export default function Home() {
               </div>
             ))}
           </div>
-        </div>
+        </Reveal>
       </section>
 
       <section className="section">
-        <div className="wrap">
+        <Reveal className="wrap">
           <h2>Who we help</h2>
           <p className="lead">
             Support for anxiety, depression, ADHD, PTSD, and other mental health
@@ -123,11 +128,11 @@ export default function Home() {
               <li key={a}>{a}</li>
             ))}
           </ul>
-        </div>
+        </Reveal>
       </section>
 
       <section className="section tint">
-        <div className="wrap measure">
+        <Reveal className="wrap measure">
           <h2>What to expect</h2>
           <p className="lead">
             In your first session, we'll talk about what brought you here and
@@ -135,11 +140,11 @@ export default function Home() {
             comfortable pace and adjust our approach as we learn what helps you
             most.
           </p>
-        </div>
+        </Reveal>
       </section>
 
       <section className="section">
-        <div className="wrap fees-glance">
+        <Reveal className="wrap fees-glance">
           <div>
             <h2>Payment</h2>
             <p>
@@ -150,7 +155,7 @@ export default function Home() {
           <Link href="/fees-insurance" className="btn btn-ghost">
             See Fees &amp; Insurance →
           </Link>
-        </div>
+        </Reveal>
       </section>
 
       <CtaBand />

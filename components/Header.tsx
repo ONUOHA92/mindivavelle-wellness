@@ -21,12 +21,12 @@ export default function Header() {
         <Link
           href="/"
           className="brand"
-          aria-label="We Listen Mental Wellness home"
+          aria-label="Mindavelle Psychiatry & Wellness home"
         >
           <span className="brand-text">
             <Image
               src="/images/logo.jpeg"
-              alt="We Listen Mental Wellness"
+              alt="Mindavelle Psychiatry & Wellness"
               width={120}
               height={80}
               priority

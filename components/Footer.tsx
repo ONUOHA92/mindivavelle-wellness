@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Reveal from '@/components/Reveal';
 import { NAV, SITE } from '@/lib/site';
 
 export default function Footer() {
@@ -7,7 +8,9 @@ export default function Footer() {
     '@type': 'MedicalBusiness',
     name: SITE.name,
     url: SITE.url,
-    description: SITE.tagline,
+    description:
+      'Psychiatric evaluations, medication management, and supportive telehealth care for patients across Colorado.',
+    image: new URL('/images/logo.jpg', SITE.url).toString(),
     telephone: SITE.phone,
     email: SITE.email,
     areaServed: {
@@ -24,7 +27,7 @@ export default function Footer() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
       />
       <footer className="site-footer" aria-label="Site footer">
-        <div className="wrap footer-grid">
+        <Reveal className="wrap footer-grid">
           <section aria-label="About Mindavelle Psychiatry and Wellness">
             <Link href="/" className="footer-brand">
               {SITE.name}
@@ -62,7 +65,7 @@ export default function Footer() {
               .
             </p>
           </section>
-        </div>
+        </Reveal>
         <div className="wrap footer-base">
           © {new Date().getFullYear()} {SITE.name}. All rights reserved.
         </div>

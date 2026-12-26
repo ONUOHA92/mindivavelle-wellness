@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Reveal from "@/components/Reveal";
 
 export default function CtaBand({
   title = "Ready to take the first step?",
@@ -9,12 +10,12 @@ export default function CtaBand({
 }) {
   return (
     <section className="cta-band">
-      <div className="wrap">
+      <Reveal className="wrap">
         <h2>{title}</h2>
         <Link href="/contact" className="btn btn-light">
           {label}
         </Link>
-      </div>
+      </Reveal>
     </section>
   );
 }
