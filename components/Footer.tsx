@@ -52,8 +52,14 @@ export default function Footer() {
             </p>
             <p className="crisis">
               If you are in crisis or need immediate help, call or text{' '}
-              <strong><a href="tel:988">988</a></strong> or call{' '}
-              <strong><a href="tel:911">911</a></strong>.
+              <strong>
+                <a href="tel:988">988</a>
+              </strong>{' '}
+              or call{' '}
+              <strong>
+                <a href="tel:911">911</a>
+              </strong>
+              .
             </p>
           </section>
         </div>
@@ -63,10 +69,17 @@ export default function Footer() {
       </footer>
 
       <nav className="mobile-bar" aria-label="Quick contact">
-        <a href={SITE.phoneHref} className="btn btn-ghost" aria-label={`Call ${SITE.name}`}>
+        <a
+          href={SITE.phoneHref}
+          className="btn btn-ghost"
+          aria-label={`Call ${SITE.name}`}
+        >
           Call
         </a>
-        <Link href="/contact" className="btn btn-primary">
+        <Link
+          href="https://app.allia.health/book/queen-eze-oqbju"
+          className="btn btn-primary"
+        >
           Free Consultation
         </Link>
       </nav>

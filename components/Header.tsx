@@ -1,10 +1,10 @@
-"use client";
+'use client';
 
-import Link from "next/link";
-import Image from "next/image";
-import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
-import { NAV } from "@/lib/site";
+import Link from 'next/link';
+import Image from 'next/image';
+import { usePathname } from 'next/navigation';
+import { useEffect, useState } from 'react';
+import { NAV } from '@/lib/site';
 
 export default function Header() {
   const pathname = usePathname();
@@ -18,7 +18,11 @@ export default function Header() {
         <div className="wrap">English </div>
       </div>
       <div className="wrap header-row">
-        <Link href="/" className="brand" aria-label="We Listen Mental Wellness home">
+        <Link
+          href="/"
+          className="brand"
+          aria-label="We Listen Mental Wellness home"
+        >
           <span className="brand-text">
             <Image
               src="/images/logo.jpeg"
@@ -33,13 +37,20 @@ export default function Header() {
 
         <nav className="nav-desktop" aria-label="Primary">
           {NAV.map((n) => (
-            <Link key={n.href} href={n.href} aria-current={pathname === n.href ? "page" : undefined}>
+            <Link
+              key={n.href}
+              href={n.href}
+              aria-current={pathname === n.href ? 'page' : undefined}
+            >
               {n.label}
             </Link>
           ))}
         </nav>
 
-        <Link href="https://care.headway.co/providers/queen-eze" className="btn btn-primary header-cta">
+        <Link
+          href="https://app.allia.health/book/queen-eze-oqbju"
+          className="btn btn-primary header-cta"
+        >
           Request an Appointment
         </Link>
 
@@ -47,7 +58,7 @@ export default function Header() {
           className="menu-toggle"
           aria-expanded={open}
           aria-controls="mobile-nav"
-          aria-label={open ? "Close menu" : "Open menu"}
+          aria-label={open ? 'Close menu' : 'Open menu'}
           onClick={() => setOpen((v) => !v)}
         >
           <span />
@@ -59,12 +70,19 @@ export default function Header() {
       {open && (
         <nav id="mobile-nav" className="nav-mobile" aria-label="Mobile">
           {NAV.map((n) => (
-            <Link key={n.href} href={n.href} aria-current={pathname === n.href ? "page" : undefined}>
+            <Link
+              key={n.href}
+              href={n.href}
+              aria-current={pathname === n.href ? 'page' : undefined}
+            >
               {n.label}
             </Link>
           ))}
-          <Link href="/contact" className="btn btn-primary">
-             Request an Appointment
+          <Link
+            href="https://app.allia.health/book/queen-eze-oqbju"
+            className="btn btn-primary"
+          >
+            Request an Appointment
           </Link>
         </nav>
       )}

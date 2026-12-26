@@ -34,7 +34,7 @@ export default function Contact() {
       <section className="section" style={{ paddingTop: '1.5rem' }}>
         <div className="wrap contact-grid">
           <Link
-            href="https://care.headway.co/providers/queen-eze"
+            href="https://app.allia.health/book/queen-eze-oqbju"
             className="btn btn-primary header-cta"
           >
             Request an Appointment
