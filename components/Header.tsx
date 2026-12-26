@@ -23,16 +23,14 @@ export default function Header() {
           className="brand"
           aria-label="Mindavelle Psychiatry & Wellness home"
         >
-          <span className="brand-text">
-            <Image
-              src="/images/logo.jpeg"
-              alt="Mindavelle Psychiatry & Wellness"
-              width={120}
-              height={80}
-              priority
-            />
-            <small>Mental Wellness</small>
-          </span>
+          <Image
+            className="brand-logo"
+            src="/images/logo.jpeg"
+            alt="Mindavelle Psychiatry & Wellness"
+            width={160}
+            height={107}
+            priority
+          />
         </Link>
 
         <nav className="nav-desktop" aria-label="Primary">
