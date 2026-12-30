@@ -1,9 +1,7 @@
 "use client";
 import { useState } from "react";
 
-// 1. Get a free key at https://web3forms.com using your sister's email
-// 2. Paste it here
-const ACCESS_KEY = "PASTE_YOUR_ACCESS_KEY_HERE";
+const ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
 
 const fields = [
   { name: "first_name", label: "First Name", type: "text", auto: "given-name" },
@@ -14,10 +12,18 @@ const fields = [
 
 export default function ContactForm() {
   const [status, setStatus] = useState("idle");
+  const [errorMessage, setErrorMessage] = useState("");
 
   async function handleSubmit(e) {
     e.preventDefault();
     const form = e.currentTarget;
+    setErrorMessage("");
+
+    if (!ACCESS_KEY) {
+      setStatus("configuration-error");
+      return;
+    }
+
     setStatus("sending");
 
     const data = new FormData(form);
@@ -25,15 +31,24 @@ export default function ContactForm() {
     data.append("subject", "New message from your website");
 
     try {
-      const res = await fetch("https://api.web3forms.com/submit", {
+      const res = await fetch("https://splitforms.com/api/submit", {
         method: "POST",
         body: data,
       });
       const result = await res.json();
-      if (!result.success) throw new Error(result.message);
+      if (!res.ok || !result.success) {
+        throw new Error(
+          result.message || "The form service rejected the submission.",
+        );
+      }
       form.reset();
       setStatus("sent");
-    } catch {
+    } catch (error) {
+      setErrorMessage(
+        error instanceof Error
+          ? error.message
+          : "An unexpected error occurred while sending the message.",
+      );
       setStatus("error");
     }
   }
@@ -89,7 +104,10 @@ export default function ContactForm() {
 
         <div role="status">
           {status === "sent" && "Message sent. We’ll get back to you."}
-          {status === "error" && "Your message didn’t send. Please try again."}
+          {status === "configuration-error" &&
+            "The contact form is not configured yet. Please call or email the practice."}
+          {status === "error" &&
+            `Your message didn’t send: ${errorMessage} Please try again or contact the practice directly.`}
         </div>
       </form>
     </section>
