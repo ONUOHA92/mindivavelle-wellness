@@ -39,7 +39,7 @@ export default function Contact() {
 
       <section className="section" style={{ paddingTop: '1.5rem' }}>
         <Reveal className="wrap contact-grid">
-          <div className="contact-form-column">
+          <div className="contact-form-column" id="send-a-message">
             <ContactForm />
           </div>
 
@@ -79,7 +79,7 @@ export default function Contact() {
         </Reveal>
       </section>
 
-      <section className="section tint" id="send-a-message">
+      <section className="section tint" >
         {/* <Reveal className="wrap measure">
           <h2>Send Us a Message</h2>
           <p>
