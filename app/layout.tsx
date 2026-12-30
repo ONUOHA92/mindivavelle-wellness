@@ -49,6 +49,7 @@ export default function RootLayout({
     <html
       lang="en"
       className={`${lora.variable} ${sourceSans.variable}`}
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
       <body suppressHydrationWarning>

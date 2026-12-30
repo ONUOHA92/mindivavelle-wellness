@@ -93,7 +93,7 @@ export default function Home() {
               <Link href="/about" className="btn btn-ghost">
                 Meet Your Provider
               </Link>
-              <Link href="/contact" className="btn btn-primary">
+              <Link href="https://app.allia.health/book/queen-eze-oqbju" className="btn btn-primary">
                 Request an Appointment
               </Link>
             </div>

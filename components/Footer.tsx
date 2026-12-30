@@ -83,7 +83,7 @@ export default function Footer() {
           href="https://app.allia.health/book/queen-eze-oqbju"
           className="btn btn-primary"
         >
-          Free Consultation
+          Consultation
         </Link>
       </nav>
     </>

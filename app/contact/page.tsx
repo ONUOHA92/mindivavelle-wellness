@@ -3,6 +3,7 @@ import Photo from '@/components/Photo';
 import Reveal from '@/components/Reveal';
 import { IMG, SITE } from '@/lib/site';
 import { createPageMetadata } from '@/lib/metadata';
+import ContactForm from '@/components/ContactForm';
 
 export const metadata = createPageMetadata({
   title: 'Contact the Practice',
@@ -25,17 +26,22 @@ export default function Contact() {
             Now accepting new patients. Patient and provider referrals are
             welcome.
           </span>
+          <div className="btn-row">
+            <Link
+              href="https://app.allia.health/book/queen-eze-oqbju"
+              className="btn btn-primary"
+            >
+              Request an Appointment
+            </Link>
+          </div>
         </Reveal>
       </section>
 
       <section className="section" style={{ paddingTop: '1.5rem' }}>
         <Reveal className="wrap contact-grid">
-          <Link
-            href="https://app.allia.health/book/queen-eze-oqbju"
-            className="btn btn-primary header-cta"
-          >
-            Request an Appointment
-          </Link>
+          <div className="contact-form-column">
+            <ContactForm />
+          </div>
 
           <aside>
             <Photo
@@ -74,7 +80,7 @@ export default function Contact() {
       </section>
 
       <section className="section tint" id="send-a-message">
-        <Reveal className="wrap measure">
+        {/* <Reveal className="wrap measure">
           <h2>Send Us a Message</h2>
           <p>
             Have a question before you book? Send us a message and we'll get
@@ -89,7 +95,7 @@ export default function Contact() {
               loading="lazy"
             />
           </div>
-        </Reveal>
+        </Reveal> */}
       </section>
     </>
   );
