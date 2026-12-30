@@ -16,11 +16,11 @@ export default function About() {
     <>
       <section className="page-head">
         <Reveal className="wrap">
-          <h1>Care that recognizes the person behind the symptoms</h1>
+          <h1>Personalized psychiatric care that puts you first</h1>
           <p className="lead">
             Mindavelle Psychiatry & Wellness provides compassionate,
-            individualized psychiatric care by telehealth across Colorado.
-            Care is available in English, and we believe good care starts with
+            individualized psychiatric care by telehealth across Colorado. Care
+            is available in English, and we believe good care starts with
             feeling truly heard and understood.
           </p>
         </Reveal>
@@ -88,19 +88,21 @@ export default function About() {
         <Reveal className="wrap split flip">
           <div>
             <blockquote className="pull" style={{ fontSize: '1.7rem' }}>
-              “Healing begins with being heard.”
+              “Healing starts with feeling heard, understood, and supported.”
             </blockquote>
             <h2>Our approach</h2>
             <p>
-              In your first session, we'll talk about what brought you here and
-              what you hope to gain from therapy. We'll work together at a
-              comfortable pace and adjust our approach as we learn what helps
-              you most.
+              At Mindavelle Psychiatry & Wellness, we begin by listening. Your
+              first visit is an opportunity to share your concerns, ask
+              questions, and discuss what you hope to achieve through care.
+              Together, we’ll explore your needs and develop a personalized plan
+              that reflects your goals.
             </p>
             <p>
-              Every person's path is different. We take time to understand your
-              story, your culture, and your goals — and we build a plan around
-              you, not around a template.
+              We take time to understand your experiences, cultural background,
+              and preferences. Our approach is collaborative and nonjudgmental,
+              with space for honest conversations and adjustments as your needs
+              evolve—because your care should be as individual as you are.
             </p>
           </div>
           <Photo

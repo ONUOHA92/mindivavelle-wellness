@@ -1,8 +1,8 @@
 export const SITE = {
   name: 'Mindavelle Psychiatry & Wellness',
   url: 'https://welistenmentalwellness.com',
-  phone: '+198 322233907',
-  phoneHref: 'tel:+198322233907',
+  phone: '+19832233907',
+  phoneHref: 'tel:+19832233907',
   email: 'mindavelle.qe@gmail.com',
   hours: '9:00 AM to 8:00 PM ET',
   tagline: 'A clearer mind, a healthier tomorrow.',
@@ -26,8 +26,8 @@ export const IMG = {
   hero: `/images/hero.jpeg`,
   provider: `/images/provider.jpeg`,
   services: `/images/queen.jpeg`,
-  about: `${CDN}/assets/2ffb42fb-cc5e-4161-a757-f565d4ba163d.jpeg`,
-  contact: `/images/appointment.jpg`,
+  about: `/images/man.jpeg`,
+  contact: `/images/mount.jpeg`,
 };
 
 export const AGES = [

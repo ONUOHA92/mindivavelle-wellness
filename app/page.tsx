@@ -26,14 +26,16 @@ export default function Home() {
         <div className="wrap hero-grid">
           <Reveal direction="left">
             <div>
-              <p className="hero-kicker">Compassionate telepsychiatry in Colorado</p>
+              <p className="hero-kicker">
+                Compassionate telepsychiatry in Colorado
+              </p>
               <h1>A clearer mind, a healthier tomorrow.</h1>
               <p className="lead">
                 Your mental health deserves thoughtful, individualized
                 attention. At Mindavelle Psychiatry & Wellness, we offer
-                psychiatric evaluations, medication management when
-                appropriate, and supportive therapy through telehealth across
-                Colorado.
+                psychiatric evaluations, medication management when appropriate,
+                and supportive therapy through telehealth across Colorado, Iowa
+                and Idaho.
               </p>
               <div className="btn-row">
                 <Link href="/contact" className="btn btn-primary">
@@ -93,7 +95,10 @@ export default function Home() {
               <Link href="/about" className="btn btn-ghost">
                 Meet Your Provider
               </Link>
-              <Link href="https://app.allia.health/book/queen-eze-oqbju" className="btn btn-primary">
+              <Link
+                href="https://app.allia.health/book/queen-eze-oqbju"
+                className="btn btn-primary"
+              >
                 Request an Appointment
               </Link>
             </div>
@@ -148,8 +153,8 @@ export default function Home() {
           <div>
             <h2>Payment</h2>
             <p>
-             $250 for the initial psychiatric evaluation and
-              $150 per follow-up.
+              $250 for the initial psychiatric evaluation and $150 per
+              follow-up.
             </p>
           </div>
           <Link href="/fees-insurance" className="btn btn-ghost">
