@@ -85,8 +85,6 @@ export default function ContactForm() {
           <select name="preferred_language" defaultValue="" required>
             <option value="" disabled>Select an option</option>
             <option>English</option>
-            <option>Spanish</option>
-            <option>French</option>
           </select>
         </label>
 
