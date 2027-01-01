@@ -140,7 +140,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .embed iframe { width: 100%; border: 0; display: block; }
 .contact-card { background: linear-gradient(145deg, #f4efdf, #faf6ea); border: 1px solid var(--line); border-radius: 20px; padding: 1.8rem; }
 .contact-card li + li { margin-top: 0.8rem; }
-.contact-card .phone { font-family: var(--serif); font-size: 1.7rem; text-decoration: none; }
+.contact-card .phone { font-family: var(--serif); font-size: 1.25rem; text-decoration: none; }
 .crisis-box { border: 1px solid var(--amber); border-left-width: 4px; border-radius: 14px; padding: 1.2rem 1.4rem; margin-top: 1.5rem; background: var(--surface); box-shadow: 0 8px 24px rgba(18, 48, 58, 0.05); }
 .crisis-box h2 { font-size: 1.3rem; margin-bottom: 0.3rem; }
 .crisis-box p { margin: 0; }
