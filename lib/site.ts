@@ -3,7 +3,7 @@ export const SITE = {
   url: 'https://welistenmentalwellness.com',
   phone: '+19832233907',
   phoneHref: 'tel:+19832233907',
-  email: 'queeneze@mindavelle.com',
+  email: 'info@mindavelle.com',
   hours: '9:00 AM to 8:00 PM ET',
   tagline: 'A clearer mind, a healthier tomorrow.',
   bookingWidget:
